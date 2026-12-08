@@ -24,9 +24,11 @@ export default function Services() {
           >
             <div className="service-img-wrapper">
               <img 
-                src="/school_bus_transit.png" 
+                src="/school_bus_transit.jpg"
                 alt="Safe school transport bus fleet" 
                 className="service-card-img" 
+                loading="lazy"
+                decoding="async"
               />
               <div className="service-badge">School Transport</div>
             </div>
@@ -75,9 +77,11 @@ export default function Services() {
           >
             <div className="service-img-wrapper">
               <img 
-                src="/college_shuttle.png" 
+                src="/college_shuttle.jpg"
                 alt="University and college shuttle bus" 
                 className="service-card-img" 
+                loading="lazy"
+                decoding="async"
               />
               <div className="service-badge institutional">University Shuttles</div>
             </div>
@@ -126,9 +130,11 @@ export default function Services() {
           >
             <div className="service-img-wrapper">
               <img 
-                src="/kerala_houseboat.png" 
+                src="/kerala_houseboat.jpg"
                 alt="All India family and group holiday tour" 
                 className="service-card-img" 
+                loading="lazy"
+                decoding="async"
               />
               <div className="service-badge">All India Tours</div>
             </div>
@@ -177,9 +183,11 @@ export default function Services() {
           >
             <div className="service-img-wrapper">
               <img 
-                src="/student_travel.png" 
+                src="/student_travel.jpg"
                 alt="School and college excursion trip" 
                 className="service-card-img" 
+                loading="lazy"
+                decoding="async"
               />
               <div className="service-badge institutional">Academic Outings</div>
             </div>
@@ -228,9 +236,11 @@ export default function Services() {
           >
             <div className="service-img-wrapper">
               <img 
-                src="/innova_crysta.png" 
+                src="/innova_crysta.jpg"
                 alt="Premium wedding transport vehicle" 
                 className="service-card-img" 
+                loading="lazy"
+                decoding="async"
               />
               <div className="service-badge">Wedding Transport</div>
             </div>

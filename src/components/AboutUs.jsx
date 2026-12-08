@@ -3,6 +3,16 @@ import './AboutUs.css';
 export default function AboutUs() {
   return (
     <section id="about" className="about-section travel-promo-section">
+      <img
+        src="/explore-large-optimized.jpg"
+        className="travel-promo-background"
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+        decoding="async"
+        width="1800"
+        height="1200"
+      />
       <div className="travel-promo-overlay" aria-hidden="true" />
       <div className="travel-promo-container">
         <div className="travel-promo-content reveal reveal-left">
@@ -30,9 +40,13 @@ export default function AboutUs() {
         <div className="travel-promo-visual reveal reveal-right" aria-hidden="true">
           <div className="travel-promo-frame">
             <img
-              src="/explore.jpg"
+              src="/explore-optimized.jpg"
               alt="Divyanshi Travels coach on a mountain road"
               className="travel-promo-image"
+              loading="lazy"
+              decoding="async"
+              width="1200"
+              height="1200"
             />
           </div>
         </div>

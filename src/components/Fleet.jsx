@@ -11,7 +11,7 @@ const FLEET_DATA = [
     ac: 'Fully AC',
     type: 'Comfort Sedan',
     description: 'Comfort sedan with premium ride quality. Ideal for city tours and airport runs.',
-    image: '/swift_dzire.png'
+    image: '/swift_dzire.jpg'
   },
   {
     id: 'honda-amaze',
@@ -22,7 +22,7 @@ const FLEET_DATA = [
     ac: 'Fully AC',
     type: 'Luxury Sedan',
     description: 'Generous legroom with a modern cabin. Perfect for small families.',
-    image: '/hondamage.png'
+    image: '/hondamage.jpg'
   },
   {
     id: 'innova-crysta',
@@ -33,7 +33,7 @@ const FLEET_DATA = [
     ac: 'Climate Control',
     type: 'Premium SUV',
     description: 'Gold standard of tourist vehicles. Captain seats and high stability.',
-    image: '/innova_crysta.png'
+    image: '/innova_crysta.jpg'
   },
   {
     id: 'scorpio',
@@ -44,7 +44,7 @@ const FLEET_DATA = [
     ac: 'Fully AC',
     type: 'Rugged SUV',
     description: 'Classic power with high clearance. Ideal for forts and rough terrain.',
-    image: '/scorpio_classic.png'
+    image: '/scorpio_classic.jpg'
   },
   {
     id: 'mg-hector',
@@ -55,7 +55,7 @@ const FLEET_DATA = [
     ac: 'Fully AC',
     type: 'Luxury SUV',
     description: 'Panoramic cabin with smart layout. Premium executive choice.',
-    image: '/mghector.png'
+    image: '/mghector.jpg'
   },
   {
     id: 'ertiga',
@@ -66,7 +66,7 @@ const FLEET_DATA = [
     ac: 'Double AC Vent',
     type: 'Affordable MUV',
     description: 'Practical family commuter with flexible seating. Economical choice.',
-    image: '/Ertiga.png'
+    image: '/Ertiga.jpg'
   },
   {
     id: 'eeco',
@@ -77,7 +77,7 @@ const FLEET_DATA = [
     ac: 'Optional AC',
     type: 'Budget Commuter',
     description: 'Practical budget van. Great for simple transfers and local runs.',
-    image: '/coaching_van.png'
+    image: '/coaching_van.jpg'
   },
   {
     id: '18-seater-bus',
@@ -88,7 +88,7 @@ const FLEET_DATA = [
     ac: 'AC & Air Suspension',
     type: 'Luxury Mini Coach',
     description: 'Individual pushback seats and PA audio. Perfect for wedding guests.',
-    image: '/charter_coach.png'
+    image: '/charter_coach.jpg'
   },
   {
     id: '26-seater-bus',
@@ -99,7 +99,7 @@ const FLEET_DATA = [
     ac: 'Fully AC & Audio',
     type: 'Travel Coach',
     description: 'Spacious layout with massive boot. Ideal for student groups.',
-    image: '/school_bus_transit.png'
+    image: '/school_bus_transit.jpg'
   }
 ];
 
@@ -169,7 +169,7 @@ export default function Fleet({ onSelectVehicle }) {
           {filteredFleet.map((car, idx) => (
             <div key={car.id} className="fleet-card">
               <div className="fleet-img-box">
-                <img src={car.image} alt={car.name} className="fleet-img" />
+                <img src={car.image} alt={car.name} className="fleet-img" loading="lazy" decoding="async" />
                 <div className="fleet-badge">{car.type}</div>
               </div>
               

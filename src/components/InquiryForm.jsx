@@ -224,9 +224,11 @@ export default function InquiryForm({ selectedPackage, selectedVehicle }) {
               className="whatsapp-image-link"
             >
               <img
-                src="/whatsapp_logo.png"
+                src="/whatsapp_logo.jpg"
                 alt="WhatsApp Contact"
                 className="whatsapp-bg-image"
+                loading="lazy"
+                decoding="async"
               />
               <div className="whatsapp-overlay">
                 <span className="whatsapp-overlay-text">Consult on WhatsApp</span>

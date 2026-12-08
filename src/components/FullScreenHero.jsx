@@ -11,7 +11,7 @@ export default function FullScreenHero() {
           <span className="fs-hero-discover">DISCOVER DESTINATIONS.</span>
           <span className="fs-hero-memories-wrapper">
             <span className="fs-hero-memories">CREATE MEMORIES</span>
-            <img src={vanImg} className="fs-hero-van" alt="Traveling Van" />
+            <img src={vanImg} className="fs-hero-van" alt="Traveling Van" decoding="async" />
           </span>
         </h1>
       </div>
